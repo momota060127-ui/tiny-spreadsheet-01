@@ -8,8 +8,8 @@ A tiny spreadsheet evaluator built for the [tiny-spreadsheet-01](https://make.fu
 
 ## Design
 
-- Tokenizer and recursive-descent parser (prefix > left-assoc `^`).
-- Excel coercions and left-to-right first-error propagation.
+- Tokenizer + recursive-descent parser (prefix > left-assoc `^`).
+- Excel coercions, left-to-right first-error propagation.
 - Syntactic cycle detection (`#CIRC!`).
-- Reference-vs-value aggregate/lookup semantics.
-- UTC-normalized Excel serial dates.
+- Ref vs. value args for aggregates/lookups.
+- Excel serial dates via UTC normalization.
